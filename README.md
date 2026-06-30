@@ -103,12 +103,9 @@ data/
 ├── test_id/
 │   ├── rgb/
 │   └── semantic_segmentation/
-└── <ood_split>/                # e.g., fog_ood/, rain_ood/, night_ood/, …
-    ├── rgb/
-    └── semantic_segmentation/
+└── <ood_split>/                # e.g., fog_ood/, night_ood/, …
+    └── rgb/
 ```
-
-OOD splits included in the paper experiments: `fog_ood`, `rain_ood`, `night_ood`, `blur_31`, `blur_51`, `noise`, and `cityscapes` (see the Figshare description for details).
 
 ---
 
