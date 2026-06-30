@@ -84,9 +84,13 @@ python setup.py build install
 cd -
 ```
 
-### 5. Prepare CARLA data
+### 5. Download dataset
 
-Organize your dataset as follows:
+Download the CARLA ID/OOD semantic segmentation dataset used in the paper from Figshare:
+
+**https://doi.org/10.6084/m9.figshare.32833763**
+
+Extract the archive and place the folders under `data/` in the repository root. The expected layout is:
 
 ```
 data/
@@ -96,11 +100,15 @@ data/
 ├── val_id/
 │   ├── rgb/
 │   └── semantic_segmentation/
-└── test_id/                    # ID test images (rgb/ only, for OOD eval)
-    └── rgb/
+├── test_id/
+│   ├── rgb/
+│   └── semantic_segmentation/
+└── <ood_split>/                # e.g., fog_ood/, rain_ood/, night_ood/, …
+    ├── rgb/
+    └── semantic_segmentation/
 ```
 
-OOD test sets (e.g., fog, blur, night) should follow the same `rgb/` layout.
+OOD splits included in the paper experiments: `fog_ood`, `rain_ood`, `night_ood`, `blur_31`, `blur_51`, `noise`, and `cityscapes` (see the Figshare description for details).
 
 ---
 
