@@ -1,0 +1,20 @@
+# Core dependencies for Routing Entropy OOD detection
+# Install detectron2 and Mask2Former separately — see README.md
+
+torch>=1.10.0
+torchvision
+opencv-python
+Pillow
+tqdm
+numpy
+scikit-learn
+matplotlib
+seaborn
+
+# Mask2Former / detectron2 runtime
+fvcore
+iopath
+omegaconf
+hydra-core
+scipy
+pycocotools

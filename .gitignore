@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Training / experiment outputs
+outputs/
+exp_*/
+analysis/
+scratch_*/
+
+# Data (too large for GitHub — provide download instructions instead)
+data/
+
+# Checkpoints
+*.pth
+*.pt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# detectron2 must be installed separately (CUDA/PyTorch dependent)
+detectron2/
+
+# Mask2Former build artifacts (source is included in this repo)
+Mask2Former/**/__pycache__/
+Mask2Former/**/*.egg-info/
+Mask2Former/**/build/
